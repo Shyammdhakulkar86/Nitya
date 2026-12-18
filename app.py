@@ -15,7 +15,7 @@ st.subheader("तूर पिकासाठी AI आधारित प्र
 
 @st.cache_resource
 def load_model():
-    return tf.keras.models.load_model("tur_model.keras")
+    return tf.keras.models.load_model("PPLD_zip.keras")
 
 @st.cache_data
 def load_classes():
